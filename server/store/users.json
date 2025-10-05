@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "name": "damir",
+      "email": "damir-isan@mail.ru",
+      "password": "$2a$10$AMpSiynJWb2uRy/PXzvqZOzfal3.4jbvjsYSYHJretidT.sbK0gju",
+      "_id": "1",
+      "createdAt": "2025-10-05T10:21:44.729Z",
+      "updatedAt": "2025-10-05T10:21:44.729Z"
+    },
+    {
+      "name": "bimbo",
+      "email": "bimbo@mail.com",
+      "password": "$2a$10$s5JcCgZuuGEbTO.dev6jD.hqr83Z/LE7YgxK/gzLpK8rlJdCASJQK",
+      "_id": "2",
+      "createdAt": "2025-10-05T20:26:27.348Z",
+      "updatedAt": "2025-10-05T20:26:27.348Z"
+    }
+  ],
+  "meta": {
+    "lastId": 2
+  }
+}

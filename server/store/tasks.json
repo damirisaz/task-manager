@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "title": "barbek",
+      "description": "barbek",
+      "status": "Завершено",
+      "priority": "Средний",
+      "dueDate": "2026-04-10T00:00:00.000Z",
+      "user": "1",
+      "_id": "1",
+      "createdAt": "2025-10-05T10:22:14.415Z",
+      "updatedAt": "2025-10-05T10:30:42.934Z"
+    }
+  ],
+  "meta": {
+    "lastId": 1
+  }
+}
